@@ -8,6 +8,16 @@
   ],
   "tracks": [
     {
+      "id": "reflection-2026-12-14",
+      "category": "reflections",
+      "title": { "es": "Cuando el miedo dirige nuestra vida", "en": "Cuando el miedo dirige nuestra vida" },
+      "description": { "es": "Reflexión del 14 de diciembre · en español", "en": "Reflection for December 14 · in Spanish" },
+      "duration": "1:54",
+      "url_es": "audio/reflection-2026-12-14-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-14"
+    },
+    {
       "id": "reflection-2026-11-30",
       "category": "reflections",
       "title": { "es": "Aprender a soltar", "en": "Aprender a soltar" },
