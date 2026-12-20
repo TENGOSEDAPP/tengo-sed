@@ -1,27 +1,543 @@
 {
   "_note": "Reflections = real Tengo Sed voice recordings (Spanish). Meditations / breathing / situational are still TEST tones - replace with real recordings. 'url_es'/'url_en' can be a path inside the GitHub repo (audio/...) or a full https link; if one language is missing the other is played. Tracks with a reflection_date stay hidden until that date.",
   "categories": [
-    { "id": "reflections", "title": { "es": "Reflexiones", "en": "Reflections" } },
-    { "id": "meditations", "title": { "es": "Meditaciones guiadas", "en": "Guided meditations" } },
-    { "id": "breathing", "title": { "es": "Ejercicios de respiración", "en": "Breathing exercises" } },
-    { "id": "situational", "title": { "es": "Para momentos difíciles", "en": "For difficult moments" } }
+    {
+      "id": "reflections",
+      "title": {
+        "es": "Reflexiones",
+        "en": "Reflections"
+      }
+    },
+    {
+      "id": "meditations",
+      "title": {
+        "es": "Meditaciones guiadas",
+        "en": "Guided meditations"
+      }
+    },
+    {
+      "id": "breathing",
+      "title": {
+        "es": "Ejercicios de respiración",
+        "en": "Breathing exercises"
+      }
+    },
+    {
+      "id": "situational",
+      "title": {
+        "es": "Para momentos difíciles",
+        "en": "For difficult moments"
+      }
+    }
   ],
   "tracks": [
     {
+      "id": "reflection-2026-12-31",
+      "category": "reflections",
+      "title": {
+        "es": "El arte de cerrar ciclos",
+        "en": "El arte de cerrar ciclos"
+      },
+      "description": {
+        "es": "Reflexión del 31 de diciembre · en español",
+        "en": "Reflection for December 31 · in Spanish"
+      },
+      "duration": "2:05",
+      "url_es": "audio/reflection-2026-12-31-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-31"
+    },
+    {
+      "id": "reflection-2026-12-30",
+      "category": "reflections",
+      "title": {
+        "es": "Elegir cómo queremos vivir",
+        "en": "Elegir cómo queremos vivir"
+      },
+      "description": {
+        "es": "Reflexión del 30 de diciembre · en español",
+        "en": "Reflection for December 30 · in Spanish"
+      },
+      "duration": "2:07",
+      "url_es": "audio/reflection-2026-12-30-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-30"
+    },
+    {
+      "id": "reflection-2026-12-29",
+      "category": "reflections",
+      "title": {
+        "es": "Aprender a vivir con más ligereza",
+        "en": "Aprender a vivir con más ligereza"
+      },
+      "description": {
+        "es": "Reflexión del 29 de diciembre · en español",
+        "en": "Reflection for December 29 · in Spanish"
+      },
+      "duration": "2:01",
+      "url_es": "audio/reflection-2026-12-29-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-29"
+    },
+    {
+      "id": "reflection-2026-12-28",
+      "category": "reflections",
+      "title": {
+        "es": "Soltar lo que ya no nos hace bien",
+        "en": "Soltar lo que ya no nos hace bien"
+      },
+      "description": {
+        "es": "Reflexión del 28 de diciembre · en español",
+        "en": "Reflection for December 28 · in Spanish"
+      },
+      "duration": "2:07",
+      "url_es": "audio/reflection-2026-12-28-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-28"
+    },
+    {
+      "id": "reflection-2026-12-27",
+      "category": "reflections",
+      "title": {
+        "es": "Reconocer nuestros pequeños logros",
+        "en": "Reconocer nuestros pequeños logros"
+      },
+      "description": {
+        "es": "Reflexión del 27 de diciembre · en español",
+        "en": "Reflection for December 27 · in Spanish"
+      },
+      "duration": "2:04",
+      "url_es": "audio/reflection-2026-12-27-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-27"
+    },
+    {
+      "id": "reflection-2026-12-26",
+      "category": "reflections",
+      "title": {
+        "es": "Cuando las expectativas nos lastiman",
+        "en": "Cuando las expectativas nos lastiman"
+      },
+      "description": {
+        "es": "Reflexión del 26 de diciembre · en español",
+        "en": "Reflection for December 26 · in Spanish"
+      },
+      "duration": "2:12",
+      "url_es": "audio/reflection-2026-12-26-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-26"
+    },
+    {
+      "id": "reflection-2026-12-25",
+      "category": "reflections",
+      "title": {
+        "es": "El verdadero regalo de la Navidad",
+        "en": "El verdadero regalo de la Navidad"
+      },
+      "description": {
+        "es": "Reflexión del 25 de diciembre · en español",
+        "en": "Reflection for December 25 · in Spanish"
+      },
+      "duration": "2:12",
+      "url_es": "audio/reflection-2026-12-25-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-25"
+    },
+    {
+      "id": "reflection-2026-12-24",
+      "category": "reflections",
+      "title": {
+        "es": "No te olvides del cumpleañero",
+        "en": "No te olvides del cumpleañero"
+      },
+      "description": {
+        "es": "Reflexión del 24 de diciembre · en español",
+        "en": "Reflection for December 24 · in Spanish"
+      },
+      "duration": "2:14",
+      "url_es": "audio/reflection-2026-12-24-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-24"
+    },
+    {
+      "id": "reflection-2026-12-23",
+      "category": "reflections",
+      "title": {
+        "es": "Hacer espacio para lo verdaderamente importante",
+        "en": "Hacer espacio para lo verdaderamente importante"
+      },
+      "description": {
+        "es": "Reflexión del 23 de diciembre · en español",
+        "en": "Reflection for December 23 · in Spanish"
+      },
+      "duration": "1:48",
+      "url_es": "audio/reflection-2026-12-23-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-23"
+    },
+    {
+      "id": "reflection-2026-12-22",
+      "category": "reflections",
+      "title": {
+        "es": "Cuando las fechas despiertan heridas",
+        "en": "Cuando las fechas despiertan heridas"
+      },
+      "description": {
+        "es": "Reflexión del 22 de diciembre · en español",
+        "en": "Reflection for December 22 · in Spanish"
+      },
+      "duration": "2:07",
+      "url_es": "audio/reflection-2026-12-22-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-22"
+    },
+    {
+      "id": "reflection-2026-12-21",
+      "category": "reflections",
+      "title": {
+        "es": "Encontrar paz en medio de la incertidumbre",
+        "en": "Encontrar paz en medio de la incertidumbre"
+      },
+      "description": {
+        "es": "Reflexión del 21 de diciembre · en español",
+        "en": "Reflection for December 21 · in Spanish"
+      },
+      "duration": "1:56",
+      "url_es": "audio/reflection-2026-12-21-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-21"
+    },
+    {
+      "id": "reflection-2026-12-20",
+      "category": "reflections",
+      "title": {
+        "es": "Los cuatro acuerdos: un camino hacia la paz",
+        "en": "Los cuatro acuerdos: un camino hacia la paz"
+      },
+      "description": {
+        "es": "Reflexión del 20 de diciembre · en español",
+        "en": "Reflection for December 20 · in Spanish"
+      },
+      "duration": "2:03",
+      "url_es": "audio/reflection-2026-12-20-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-20"
+    },
+    {
+      "id": "reflection-2026-12-19",
+      "category": "reflections",
+      "title": {
+        "es": "De la culpa a la responsabilidad",
+        "en": "De la culpa a la responsabilidad"
+      },
+      "description": {
+        "es": "Reflexión del 19 de diciembre · en español",
+        "en": "Reflection for December 19 · in Spanish"
+      },
+      "duration": "2:01",
+      "url_es": "audio/reflection-2026-12-19-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-19"
+    },
+    {
+      "id": "reflection-2026-12-18",
+      "category": "reflections",
+      "title": {
+        "es": "El mejor regalo no viene envuelto",
+        "en": "El mejor regalo no viene envuelto"
+      },
+      "description": {
+        "es": "Reflexión del 18 de diciembre · en español",
+        "en": "Reflection for December 18 · in Spanish"
+      },
+      "duration": "2:57",
+      "url_es": "audio/reflection-2026-12-18-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-18"
+    },
+    {
+      "id": "reflection-2026-12-17",
+      "category": "reflections",
+      "title": {
+        "es": "Lo que sembramos en los demás",
+        "en": "Lo que sembramos en los demás"
+      },
+      "description": {
+        "es": "Reflexión del 17 de diciembre · en español",
+        "en": "Reflection for December 17 · in Spanish"
+      },
+      "duration": "1:57",
+      "url_es": "audio/reflection-2026-12-17-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-17"
+    },
+    {
+      "id": "reflection-2026-12-16",
+      "category": "reflections",
+      "title": {
+        "es": "Aprender a desapegarnos con amor",
+        "en": "Aprender a desapegarnos con amor"
+      },
+      "description": {
+        "es": "Reflexión del 16 de diciembre · en español",
+        "en": "Reflection for December 16 · in Spanish"
+      },
+      "duration": "2:06",
+      "url_es": "audio/reflection-2026-12-16-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-16"
+    },
+    {
+      "id": "reflection-2026-12-15",
+      "category": "reflections",
+      "title": {
+        "es": "Aprender a vivir sin compararnos",
+        "en": "Aprender a vivir sin compararnos"
+      },
+      "description": {
+        "es": "Reflexión del 15 de diciembre · en español",
+        "en": "Reflection for December 15 · in Spanish"
+      },
+      "duration": "1:44",
+      "url_es": "audio/reflection-2026-12-15-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-15"
+    },
+    {
       "id": "reflection-2026-12-14",
       "category": "reflections",
-      "title": { "es": "Cuando el miedo dirige nuestra vida", "en": "Cuando el miedo dirige nuestra vida" },
-      "description": { "es": "Reflexión del 14 de diciembre · en español", "en": "Reflection for December 14 · in Spanish" },
+      "title": {
+        "es": "Cuando el miedo dirige nuestra vida",
+        "en": "Cuando el miedo dirige nuestra vida"
+      },
+      "description": {
+        "es": "Reflexión del 14 de diciembre · en español",
+        "en": "Reflection for December 14 · in Spanish"
+      },
       "duration": "1:54",
       "url_es": "audio/reflection-2026-12-14-es.mp3",
       "topic_tag": "",
       "reflection_date": "2026-12-14"
     },
     {
+      "id": "reflection-2026-12-13",
+      "category": "reflections",
+      "title": {
+        "es": "Confiar en nuestro proceso",
+        "en": "Confiar en nuestro proceso"
+      },
+      "description": {
+        "es": "Reflexión del 13 de diciembre · en español",
+        "en": "Reflection for December 13 · in Spanish"
+      },
+      "duration": "1:56",
+      "url_es": "audio/reflection-2026-12-13-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-13"
+    },
+    {
+      "id": "reflection-2026-12-12",
+      "category": "reflections",
+      "title": {
+        "es": "La libertad de decir no",
+        "en": "La libertad de decir no"
+      },
+      "description": {
+        "es": "Reflexión del 12 de diciembre · en español",
+        "en": "Reflection for December 12 · in Spanish"
+      },
+      "duration": "2:00",
+      "url_es": "audio/reflection-2026-12-12-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-12"
+    },
+    {
+      "id": "reflection-2026-12-11",
+      "category": "reflections",
+      "title": {
+        "es": "La alegría de lo sencillo",
+        "en": "La alegría de lo sencillo"
+      },
+      "description": {
+        "es": "Reflexión del 11 de diciembre · en español",
+        "en": "Reflection for December 11 · in Spanish"
+      },
+      "duration": "1:47",
+      "url_es": "audio/reflection-2026-12-11-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-11"
+    },
+    {
+      "id": "reflection-2026-12-10",
+      "category": "reflections",
+      "title": {
+        "es": "Recuperar nuestro poder personal",
+        "en": "Recuperar nuestro poder personal"
+      },
+      "description": {
+        "es": "Reflexión del 10 de diciembre · en español",
+        "en": "Reflection for December 10 · in Spanish"
+      },
+      "duration": "1:51",
+      "url_es": "audio/reflection-2026-12-10-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-10"
+    },
+    {
+      "id": "reflection-2026-12-09",
+      "category": "reflections",
+      "title": {
+        "es": "Aprender a recibir amor",
+        "en": "Aprender a recibir amor"
+      },
+      "description": {
+        "es": "Reflexión del 9 de diciembre · en español",
+        "en": "Reflection for December 9 · in Spanish"
+      },
+      "duration": "2:14",
+      "url_es": "audio/reflection-2026-12-09-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-09"
+    },
+    {
+      "id": "reflection-2026-12-08",
+      "category": "reflections",
+      "title": {
+        "es": "Sincronicidad: cuando las coincidencias cobran sentido",
+        "en": "Sincronicidad: cuando las coincidencias cobran sentido"
+      },
+      "description": {
+        "es": "Reflexión del 8 de diciembre · en español",
+        "en": "Reflection for December 8 · in Spanish"
+      },
+      "duration": "2:15",
+      "url_es": "audio/reflection-2026-12-08-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-08"
+    },
+    {
+      "id": "reflection-2026-12-07",
+      "category": "reflections",
+      "title": {
+        "es": "Cuando las fiestas despiertan heridas del pasado",
+        "en": "Cuando las fiestas despiertan heridas del pasado"
+      },
+      "description": {
+        "es": "Reflexión del 7 de diciembre · en español",
+        "en": "Reflection for December 7 · in Spanish"
+      },
+      "duration": "2:21",
+      "url_es": "audio/reflection-2026-12-07-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-07"
+    },
+    {
+      "id": "reflection-2026-12-06",
+      "category": "reflections",
+      "title": {
+        "es": "La compasión no exige estar de acuerdo",
+        "en": "La compasión no exige estar de acuerdo"
+      },
+      "description": {
+        "es": "Reflexión del 6 de diciembre · en español",
+        "en": "Reflection for December 6 · in Spanish"
+      },
+      "duration": "1:50",
+      "url_es": "audio/reflection-2026-12-06-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-06"
+    },
+    {
+      "id": "reflection-2026-12-05",
+      "category": "reflections",
+      "title": {
+        "es": "Ama lo que es",
+        "en": "Ama lo que es"
+      },
+      "description": {
+        "es": "Reflexión del 5 de diciembre · en español",
+        "en": "Reflection for December 5 · in Spanish"
+      },
+      "duration": "2:22",
+      "url_es": "audio/reflection-2026-12-05-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-05"
+    },
+    {
+      "id": "reflection-2026-12-04",
+      "category": "reflections",
+      "title": {
+        "es": "Paso 12: compartir lo que hemos recibido",
+        "en": "Paso 12: compartir lo que hemos recibido"
+      },
+      "description": {
+        "es": "Reflexión del 4 de diciembre · en español",
+        "en": "Reflection for December 4 · in Spanish"
+      },
+      "duration": "2:43",
+      "url_es": "audio/reflection-2026-12-04-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-04"
+    },
+    {
+      "id": "reflection-2026-12-03",
+      "category": "reflections",
+      "title": {
+        "es": "Mirar la vida con ojos nuevos",
+        "en": "Mirar la vida con ojos nuevos"
+      },
+      "description": {
+        "es": "Reflexión del 3 de diciembre · en español",
+        "en": "Reflection for December 3 · in Spanish"
+      },
+      "duration": "1:54",
+      "url_es": "audio/reflection-2026-12-03-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-03"
+    },
+    {
+      "id": "reflection-2026-12-02",
+      "category": "reflections",
+      "title": {
+        "es": "Pasar el mensaje",
+        "en": "Pasar el mensaje"
+      },
+      "description": {
+        "es": "Reflexión del 2 de diciembre · en español",
+        "en": "Reflection for December 2 · in Spanish"
+      },
+      "duration": "2:34",
+      "url_es": "audio/reflection-2026-12-02-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-02"
+    },
+    {
+      "id": "reflection-2026-12-01",
+      "category": "reflections",
+      "title": {
+        "es": "Pidamos ayuda",
+        "en": "Pidamos ayuda"
+      },
+      "description": {
+        "es": "Reflexión del 1 de diciembre · en español",
+        "en": "Reflection for December 1 · in Spanish"
+      },
+      "duration": "2:28",
+      "url_es": "audio/reflection-2026-12-01-es.mp3",
+      "topic_tag": "",
+      "reflection_date": "2026-12-01"
+    },
+    {
       "id": "reflection-2026-11-30",
       "category": "reflections",
-      "title": { "es": "Aprender a soltar", "en": "Aprender a soltar" },
-      "description": { "es": "Reflexión del 30 de noviembre · en español", "en": "Reflection for November 30 · in Spanish" },
+      "title": {
+        "es": "Aprender a soltar",
+        "en": "Aprender a soltar"
+      },
+      "description": {
+        "es": "Reflexión del 30 de noviembre · en español",
+        "en": "Reflection for November 30 · in Spanish"
+      },
       "duration": "2:38",
       "url_es": "audio/reflection-2026-11-30-es.m4a",
       "topic_tag": "",
@@ -30,8 +546,14 @@
     {
       "id": "reflection-2026-11-29",
       "category": "reflections",
-      "title": { "es": "Aprender a responder en lugar de reaccinar", "en": "Aprender a responder en lugar de reaccinar" },
-      "description": { "es": "Reflexión del 29 de noviembre · en español", "en": "Reflection for November 29 · in Spanish" },
+      "title": {
+        "es": "Aprender a responder en lugar de reaccinar",
+        "en": "Aprender a responder en lugar de reaccinar"
+      },
+      "description": {
+        "es": "Reflexión del 29 de noviembre · en español",
+        "en": "Reflection for November 29 · in Spanish"
+      },
       "duration": "4:00",
       "url_es": "audio/reflection-2026-11-29-es.m4a",
       "topic_tag": "",
@@ -40,8 +562,14 @@
     {
       "id": "reflection-2026-11-09",
       "category": "reflections",
-      "title": { "es": "La Oracion es mucho mas que rezar", "en": "La Oracion es mucho mas que rezar" },
-      "description": { "es": "Reflexión del 9 de noviembre · en español", "en": "Reflection for November 9 · in Spanish" },
+      "title": {
+        "es": "La Oracion es mucho mas que rezar",
+        "en": "La Oracion es mucho mas que rezar"
+      },
+      "description": {
+        "es": "Reflexión del 9 de noviembre · en español",
+        "en": "Reflection for November 9 · in Spanish"
+      },
       "duration": "2:50",
       "url_es": "audio/reflection-2026-11-09-es.m4a",
       "topic_tag": "",
@@ -50,8 +578,14 @@
     {
       "id": "reflection-2026-10-31",
       "category": "reflections",
-      "title": { "es": "Vivir El Presente Me Trae Paz", "en": "Vivir El Presente Me Trae Paz" },
-      "description": { "es": "Reflexión del 31 de octubre · en español", "en": "Reflection for October 31 · in Spanish" },
+      "title": {
+        "es": "Vivir El Presente Me Trae Paz",
+        "en": "Vivir El Presente Me Trae Paz"
+      },
+      "description": {
+        "es": "Reflexión del 31 de octubre · en español",
+        "en": "Reflection for October 31 · in Spanish"
+      },
       "duration": "5:53",
       "url_es": "audio/reflection-2026-10-31-es.m4a",
       "topic_tag": "",
@@ -60,8 +594,14 @@
     {
       "id": "reflection-2026-10-30",
       "category": "reflections",
-      "title": { "es": "La Confianza Me Abre Caminos", "en": "La Confianza Me Abre Caminos" },
-      "description": { "es": "Reflexión del 30 de octubre · en español", "en": "Reflection for October 30 · in Spanish" },
+      "title": {
+        "es": "La Confianza Me Abre Caminos",
+        "en": "La Confianza Me Abre Caminos"
+      },
+      "description": {
+        "es": "Reflexión del 30 de octubre · en español",
+        "en": "Reflection for October 30 · in Spanish"
+      },
       "duration": "6:22",
       "url_es": "audio/reflection-2026-10-30-es.m4a",
       "topic_tag": "",
@@ -70,8 +610,14 @@
     {
       "id": "reflection-2026-10-29",
       "category": "reflections",
-      "title": { "es": "La Paciencia Me Da Fortaleza", "en": "La Paciencia Me Da Fortaleza" },
-      "description": { "es": "Reflexión del 29 de octubre · en español", "en": "Reflection for October 29 · in Spanish" },
+      "title": {
+        "es": "La Paciencia Me Da Fortaleza",
+        "en": "La Paciencia Me Da Fortaleza"
+      },
+      "description": {
+        "es": "Reflexión del 29 de octubre · en español",
+        "en": "Reflection for October 29 · in Spanish"
+      },
       "duration": "5:40",
       "url_es": "audio/reflection-2026-10-29-es.m4a",
       "topic_tag": "",
@@ -80,8 +626,14 @@
     {
       "id": "reflection-2026-10-28",
       "category": "reflections",
-      "title": { "es": "Pequeños Pasos Tambien Cuentan", "en": "Pequeños Pasos Tambien Cuentan" },
-      "description": { "es": "Reflexión del 28 de octubre · en español", "en": "Reflection for October 28 · in Spanish" },
+      "title": {
+        "es": "Pequeños Pasos Tambien Cuentan",
+        "en": "Pequeños Pasos Tambien Cuentan"
+      },
+      "description": {
+        "es": "Reflexión del 28 de octubre · en español",
+        "en": "Reflection for October 28 · in Spanish"
+      },
       "duration": "5:09",
       "url_es": "audio/reflection-2026-10-28-es.m4a",
       "topic_tag": "",
@@ -90,8 +642,14 @@
     {
       "id": "reflection-2026-10-27",
       "category": "reflections",
-      "title": { "es": "La Gratitud Transforma Mi Vida", "en": "La Gratitud Transforma Mi Vida" },
-      "description": { "es": "Reflexión del 27 de octubre · en español", "en": "Reflection for October 27 · in Spanish" },
+      "title": {
+        "es": "La Gratitud Transforma Mi Vida",
+        "en": "La Gratitud Transforma Mi Vida"
+      },
+      "description": {
+        "es": "Reflexión del 27 de octubre · en español",
+        "en": "Reflection for October 27 · in Spanish"
+      },
       "duration": "5:21",
       "url_es": "audio/reflection-2026-10-27-es.m4a",
       "topic_tag": "",
@@ -100,8 +658,14 @@
     {
       "id": "reflection-2026-10-26",
       "category": "reflections",
-      "title": { "es": "El Servicio Me Da Proposito", "en": "El Servicio Me Da Proposito" },
-      "description": { "es": "Reflexión del 26 de octubre · en español", "en": "Reflection for October 26 · in Spanish" },
+      "title": {
+        "es": "El Servicio Me Da Proposito",
+        "en": "El Servicio Me Da Proposito"
+      },
+      "description": {
+        "es": "Reflexión del 26 de octubre · en español",
+        "en": "Reflection for October 26 · in Spanish"
+      },
       "duration": "5:15",
       "url_es": "audio/reflection-2026-10-26-es.m4a",
       "topic_tag": "",
@@ -110,8 +674,14 @@
     {
       "id": "reflection-2026-10-25",
       "category": "reflections",
-      "title": { "es": "Reparar Rapido Protege Mi Paz", "en": "Reparar Rapido Protege Mi Paz" },
-      "description": { "es": "Reflexión del 25 de octubre · en español", "en": "Reflection for October 25 · in Spanish" },
+      "title": {
+        "es": "Reparar Rapido Protege Mi Paz",
+        "en": "Reparar Rapido Protege Mi Paz"
+      },
+      "description": {
+        "es": "Reflexión del 25 de octubre · en español",
+        "en": "Reflection for October 25 · in Spanish"
+      },
       "duration": "7:09",
       "url_es": "audio/reflection-2026-10-25-es.m4a",
       "topic_tag": "",
@@ -120,8 +690,14 @@
     {
       "id": "reflection-2026-10-24",
       "category": "reflections",
-      "title": { "es": "La Honestidad Me Da Libertad", "en": "La Honestidad Me Da Libertad" },
-      "description": { "es": "Reflexión del 24 de octubre · en español", "en": "Reflection for October 24 · in Spanish" },
+      "title": {
+        "es": "La Honestidad Me Da Libertad",
+        "en": "La Honestidad Me Da Libertad"
+      },
+      "description": {
+        "es": "Reflexión del 24 de octubre · en español",
+        "en": "Reflection for October 24 · in Spanish"
+      },
       "duration": "4:54",
       "url_es": "audio/reflection-2026-10-24-es.m4a",
       "topic_tag": "",
@@ -130,8 +706,14 @@
     {
       "id": "reflection-2026-10-23",
       "category": "reflections",
-      "title": { "es": "Soltar El Control Me Da Paz", "en": "Soltar El Control Me Da Paz" },
-      "description": { "es": "Reflexión del 23 de octubre · en español", "en": "Reflection for October 23 · in Spanish" },
+      "title": {
+        "es": "Soltar El Control Me Da Paz",
+        "en": "Soltar El Control Me Da Paz"
+      },
+      "description": {
+        "es": "Reflexión del 23 de octubre · en español",
+        "en": "Reflection for October 23 · in Spanish"
+      },
       "duration": "4:50",
       "url_es": "audio/reflection-2026-10-23-es.m4a",
       "topic_tag": "",
@@ -140,8 +722,14 @@
     {
       "id": "reflection-2026-10-22",
       "category": "reflections",
-      "title": { "es": "La Autocompasion Me Fortalece", "en": "La Autocompasion Me Fortalece" },
-      "description": { "es": "Reflexión del 22 de octubre · en español", "en": "Reflection for October 22 · in Spanish" },
+      "title": {
+        "es": "La Autocompasion Me Fortalece",
+        "en": "La Autocompasion Me Fortalece"
+      },
+      "description": {
+        "es": "Reflexión del 22 de octubre · en español",
+        "en": "Reflection for October 22 · in Spanish"
+      },
       "duration": "4:22",
       "url_es": "audio/reflection-2026-10-22-es.m4a",
       "topic_tag": "",
@@ -150,8 +738,14 @@
     {
       "id": "reflection-2026-10-21",
       "category": "reflections",
-      "title": { "es": "Mis Emociones Son Mensajes", "en": "Mis Emociones Son Mensajes" },
-      "description": { "es": "Reflexión del 21 de octubre · en español", "en": "Reflection for October 21 · in Spanish" },
+      "title": {
+        "es": "Mis Emociones Son Mensajes",
+        "en": "Mis Emociones Son Mensajes"
+      },
+      "description": {
+        "es": "Reflexión del 21 de octubre · en español",
+        "en": "Reflection for October 21 · in Spanish"
+      },
       "duration": "4:29",
       "url_es": "audio/reflection-2026-10-21-es.m4a",
       "topic_tag": "",
@@ -160,8 +754,14 @@
     {
       "id": "reflection-2026-10-20",
       "category": "reflections",
-      "title": { "es": "Vivir En El Presente", "en": "Vivir En El Presente" },
-      "description": { "es": "Reflexión del 20 de octubre · en español", "en": "Reflection for October 20 · in Spanish" },
+      "title": {
+        "es": "Vivir En El Presente",
+        "en": "Vivir En El Presente"
+      },
+      "description": {
+        "es": "Reflexión del 20 de octubre · en español",
+        "en": "Reflection for October 20 · in Spanish"
+      },
       "duration": "4:07",
       "url_es": "audio/reflection-2026-10-20-es.m4a",
       "topic_tag": "",
@@ -170,8 +770,14 @@
     {
       "id": "reflection-2026-10-19",
       "category": "reflections",
-      "title": { "es": "Poner Limites Tambien Es Amor", "en": "Poner Limites Tambien Es Amor" },
-      "description": { "es": "Reflexión del 19 de octubre · en español", "en": "Reflection for October 19 · in Spanish" },
+      "title": {
+        "es": "Poner Limites Tambien Es Amor",
+        "en": "Poner Limites Tambien Es Amor"
+      },
+      "description": {
+        "es": "Reflexión del 19 de octubre · en español",
+        "en": "Reflection for October 19 · in Spanish"
+      },
       "duration": "3:49",
       "url_es": "audio/reflection-2026-10-19-es.m4a",
       "topic_tag": "",
@@ -180,8 +786,14 @@
     {
       "id": "reflection-2026-10-15",
       "category": "reflections",
-      "title": { "es": "La compasión empieza por mí mismo", "en": "Compassion begins with myself" },
-      "description": { "es": "Reflexión del 15 de octubre · en español", "en": "Reflection for October 15 · in Spanish" },
+      "title": {
+        "es": "La compasión empieza por mí mismo",
+        "en": "Compassion begins with myself"
+      },
+      "description": {
+        "es": "Reflexión del 15 de octubre · en español",
+        "en": "Reflection for October 15 · in Spanish"
+      },
       "duration": "4:32",
       "url_es": "audio/reflection-2026-10-15-es.m4a",
       "topic_tag": "self_compassion",
@@ -190,8 +802,14 @@
     {
       "id": "reflection-2026-10-14",
       "category": "reflections",
-      "title": { "es": "Los límites también son amor", "en": "Boundaries are love too" },
-      "description": { "es": "Reflexión del 14 de octubre · en español", "en": "Reflection for October 14 · in Spanish" },
+      "title": {
+        "es": "Los límites también son amor",
+        "en": "Boundaries are love too"
+      },
+      "description": {
+        "es": "Reflexión del 14 de octubre · en español",
+        "en": "Reflection for October 14 · in Spanish"
+      },
       "duration": "4:50",
       "url_es": "audio/reflection-2026-10-14-es.m4a",
       "topic_tag": "boundaries",
@@ -200,8 +818,14 @@
     {
       "id": "reflection-2026-10-13",
       "category": "reflections",
-      "title": { "es": "La humildad me abre al crecimiento", "en": "Humility opens me to growth" },
-      "description": { "es": "Reflexión del 13 de octubre · en español", "en": "Reflection for October 13 · in Spanish" },
+      "title": {
+        "es": "La humildad me abre al crecimiento",
+        "en": "Humility opens me to growth"
+      },
+      "description": {
+        "es": "Reflexión del 13 de octubre · en español",
+        "en": "Reflection for October 13 · in Spanish"
+      },
       "duration": "4:27",
       "url_es": "audio/reflection-2026-10-13-es.m4a",
       "topic_tag": "humility",
@@ -210,8 +834,14 @@
     {
       "id": "reflection-2026-10-12",
       "category": "reflections",
-      "title": { "es": "Vivir el presente, un día a la vez", "en": "Living in the present, one day at a time" },
-      "description": { "es": "Reflexión del 12 de octubre · en español", "en": "Reflection for October 12 · in Spanish" },
+      "title": {
+        "es": "Vivir el presente, un día a la vez",
+        "en": "Living in the present, one day at a time"
+      },
+      "description": {
+        "es": "Reflexión del 12 de octubre · en español",
+        "en": "Reflection for October 12 · in Spanish"
+      },
       "duration": "4:07",
       "url_es": "audio/reflection-2026-10-12-es.m4a",
       "topic_tag": "acceptance",
@@ -220,8 +850,14 @@
     {
       "id": "reflection-2026-10-11",
       "category": "reflections",
-      "title": { "es": "El perdón me libera", "en": "Forgiveness sets me free" },
-      "description": { "es": "Reflexión del 11 de octubre · en español", "en": "Reflection for October 11 · in Spanish" },
+      "title": {
+        "es": "El perdón me libera",
+        "en": "Forgiveness sets me free"
+      },
+      "description": {
+        "es": "Reflexión del 11 de octubre · en español",
+        "en": "Reflection for October 11 · in Spanish"
+      },
       "duration": "4:30",
       "url_es": "audio/reflection-2026-10-11-es.m4a",
       "topic_tag": "forgiveness",
@@ -230,8 +866,14 @@
     {
       "id": "reflection-2026-10-10",
       "category": "reflections",
-      "title": { "es": "La gratitud cambia mi perspectiva", "en": "Gratitude changes my perspective" },
-      "description": { "es": "Reflexión del 10 de octubre · en español", "en": "Reflection for October 10 · in Spanish" },
+      "title": {
+        "es": "La gratitud cambia mi perspectiva",
+        "en": "Gratitude changes my perspective"
+      },
+      "description": {
+        "es": "Reflexión del 10 de octubre · en español",
+        "en": "Reflection for October 10 · in Spanish"
+      },
       "duration": "4:35",
       "url_es": "audio/reflection-2026-10-10-es.m4a",
       "topic_tag": "gratitude",
@@ -240,8 +882,14 @@
     {
       "id": "reflection-2026-10-09",
       "category": "reflections",
-      "title": { "es": "Mi historia también importa", "en": "My story matters too" },
-      "description": { "es": "Reflexión del 9 de octubre · en español", "en": "Reflection for October 9 · in Spanish" },
+      "title": {
+        "es": "Mi historia también importa",
+        "en": "My story matters too"
+      },
+      "description": {
+        "es": "Reflexión del 9 de octubre · en español",
+        "en": "Reflection for October 9 · in Spanish"
+      },
       "duration": "4:35",
       "url_es": "audio/reflection-2026-10-09-es.m4a",
       "topic_tag": "trauma",
@@ -250,8 +898,14 @@
     {
       "id": "reflection-2026-10-08",
       "category": "reflections",
-      "title": { "es": "Lo que no puedo controlar", "en": "What I can't control" },
-      "description": { "es": "Reflexión del 8 de octubre · en español", "en": "Reflection for October 8 · in Spanish" },
+      "title": {
+        "es": "Lo que no puedo controlar",
+        "en": "What I can't control"
+      },
+      "description": {
+        "es": "Reflexión del 8 de octubre · en español",
+        "en": "Reflection for October 8 · in Spanish"
+      },
       "duration": "4:28",
       "url_es": "audio/reflection-2026-10-08-es.m4a",
       "topic_tag": "acceptance",
@@ -260,8 +914,14 @@
     {
       "id": "reflection-2026-10-07",
       "category": "reflections",
-      "title": { "es": "Una pausa puede cambiarlo todo", "en": "A pause can change everything" },
-      "description": { "es": "Reflexión del 7 de octubre · en español", "en": "Reflection for October 7 · in Spanish" },
+      "title": {
+        "es": "Una pausa puede cambiarlo todo",
+        "en": "A pause can change everything"
+      },
+      "description": {
+        "es": "Reflexión del 7 de octubre · en español",
+        "en": "Reflection for October 7 · in Spanish"
+      },
       "duration": "4:24",
       "url_es": "audio/reflection-2026-10-07-es.m4a",
       "topic_tag": "anxiety",
@@ -270,8 +930,14 @@
     {
       "id": "reflection-2026-10-06",
       "category": "reflections",
-      "title": { "es": "Cuidemos de nosotros mismos", "en": "Let's take care of ourselves" },
-      "description": { "es": "Reflexión del 6 de octubre · en español", "en": "Reflection for October 6 · in Spanish" },
+      "title": {
+        "es": "Cuidemos de nosotros mismos",
+        "en": "Let's take care of ourselves"
+      },
+      "description": {
+        "es": "Reflexión del 6 de octubre · en español",
+        "en": "Reflection for October 6 · in Spanish"
+      },
       "duration": "4:20",
       "url_es": "audio/reflection-2026-10-06-es.m4a",
       "topic_tag": "self_care",
@@ -280,8 +946,14 @@
     {
       "id": "meditation-bells",
       "category": "meditations",
-      "title": { "es": "Meditación con campanas", "en": "Bell meditation" },
-      "description": { "es": "Respira con calma entre cada campana", "en": "Breathe calmly between each bell" },
+      "title": {
+        "es": "Meditación con campanas",
+        "en": "Bell meditation"
+      },
+      "description": {
+        "es": "Respira con calma entre cada campana",
+        "en": "Breathe calmly between each bell"
+      },
       "duration": "1:00",
       "url_es": "audio/bell-meditation.wav",
       "topic_tag": "acceptance"
@@ -289,8 +961,14 @@
     {
       "id": "meditation-calm",
       "category": "meditations",
-      "title": { "es": "Calma interior", "en": "Inner calm" },
-      "description": { "es": "Un minuto para volver a ti", "en": "One minute to come back to yourself" },
+      "title": {
+        "es": "Calma interior",
+        "en": "Inner calm"
+      },
+      "description": {
+        "es": "Un minuto para volver a ti",
+        "en": "One minute to come back to yourself"
+      },
       "duration": "1:00",
       "url_es": "audio/calm-drone.wav",
       "topic_tag": "anxiety"
@@ -298,8 +976,14 @@
     {
       "id": "breathing-478",
       "category": "breathing",
-      "title": { "es": "Respiración 4-7-8", "en": "4-7-8 breathing" },
-      "description": { "es": "Inhala con el tono que sube, sostén, exhala con el que baja", "en": "Inhale as the tone rises, hold, exhale as it falls" },
+      "title": {
+        "es": "Respiración 4-7-8",
+        "en": "4-7-8 breathing"
+      },
+      "description": {
+        "es": "Inhala con el tono que sube, sostén, exhala con el que baja",
+        "en": "Inhale as the tone rises, hold, exhale as it falls"
+      },
       "duration": "0:57",
       "url_es": "audio/breathing-478.wav",
       "topic_tag": "anxiety"
@@ -307,8 +991,14 @@
     {
       "id": "situational-overthinking",
       "category": "situational",
-      "title": { "es": "Cuando no puedo dejar de pensar", "en": "When I can't stop thinking" },
-      "description": { "es": "Un ancla para la mente acelerada", "en": "An anchor for a racing mind" },
+      "title": {
+        "es": "Cuando no puedo dejar de pensar",
+        "en": "When I can't stop thinking"
+      },
+      "description": {
+        "es": "Un ancla para la mente acelerada",
+        "en": "An anchor for a racing mind"
+      },
       "duration": "1:00",
       "url_es": "audio/calm-drone.wav",
       "topic_tag": "anxiety"
